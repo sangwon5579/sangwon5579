@@ -1,3 +1,4 @@
+
 <div align="center">
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=200&section=header&text=Sangwon%20Cho&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38)
@@ -8,36 +9,33 @@
 
 ## 👨‍💻 About Me
 
-- 중앙대학교 소프트웨어학부 
-- **Backend** 중심으로 서비스를 개발하고 있습니다.
-- 실제 사용자의 문제를 해결하고, 안정적으로 운영할 수 있는 시스템을 만드는 데 관심이 있습니다.
+- Software Engineering student at Chung-Ang University.
+- Backend-focused developer with hands-on experience in full-stack development.
+- Passionate about solving real-world problems and building reliable, maintainable systems.
 
 ## 🌱 Experience
 
-| 활동 | 기간 | 설명 |
+| Organization | Period | Role |
 |:---|:---|:---|
-| **중앙대학교 Computer Systems Lab (CSLab)** | 2026.06 ~ | 학부연구생 |
-| **[Pagen](https://pagen.it.kr)** | 2026.03 ~ 현재 | 창업 · 1인 풀스택 개발 |
-| **멋쟁이사자처럼 중앙대학교 14기** | 2026.03 ~ 2026.11 | 백엔드 파트 |
-| **한화시스템 BEYOND SW CAMP** | 2025.06 ~ 2025.12 | 풀스택 개발 교육 및 팀 프로젝트 |
-| **중앙대학교 ChAOS** | 2024.03 ~ 2024.12 | 알고리즘 동아리 |
+| **Computer Systems Lab (CSLab), Chung-Ang University** | Jun 2026 – Present | Undergraduate Researcher |
+| **[Pagen](https://pagen.it.kr)** | Mar 2026 – Present | Founder & Solo Full-Stack Developer |
+| **LIKELION at Chung-Ang University, 14th Cohort** | Mar 2026 – Nov 2026 | Backend Developer |
+| **Hanwha Systems BEYOND SW CAMP** | Jun 2025 – Dec 2025 | Full-Stack Development Training & Team Projects |
+| **ChAOS, Chung-Ang University** | Mar 2024 – Dec 2024 | Algorithms & Problem-Solving Club |
 
-## 🚀 Projects
+## 🚀 Selected Projects
 
-### Service & Team Projects
-
-| 프로젝트 | 기간 | 설명 | 기술 |
+| Project | Period | Description | Tech Stack |
 |:---|:---|:---|:---|
-| **[LION:LINK (멋사동네)](https://github.com/ChungangHackathon)** | 2026.11 | 동문 검색·커피챗·실시간 채팅 플랫폼 | Spring Boot, MySQL |
-| **DrimFlow** | 2026.2학기 | 기업 연계 Embedded Workflow Platform | Java, Spring Boot, React |
-| **Hermes** | 2026.2학기 | 스마트폰 알림을 공간별 IoT 기기로 전달하는 스마트홈 시스템 | Android, Raspberry Pi, Python |
-| **[SAi](https://github.com/likelion14-hackathon-pride)** | 2026.08 ~ 09 | 근거 기반 조직 지식 자동화 AI | Django, PostgreSQL, pgvector |
-| **[VERITAS](https://github.com/2026-1-CAU-Capstone-Design-Team2)** | 2026.05 ~ 06 | 로컬 LLM 기반 리서치·문서 작성 데스크톱 어시스턴트 | Python, FastAPI, PySide6, llama.cpp |
-| **[삼성회계법인 안산지점](https://ssacc.kr)** | 2026.02 ~ 10 | 고객사 홈페이지 및 관리자 CMS · 1인 SI 개발 | Django, React, PostgreSQL |
-| **AcaManager** | 2025.12 ~ 2026.10 | 학원 운영 관리 시스템 · 2개 팀 한 학기 실사용 · 서비스 종료 | Spring Boot, React, PostgreSQL |
-| **[ORDER101](https://github.com/beyond-sw-camp/be18-fin-SYNERGY-ORDER101)** | 2025.10 ~ 12 | AI 수요예측 기반 발주·재고·배송 통합 SCM | Spring Boot, FastAPI, LightGBM, CatBoost |
-| **[SpecGuard](https://github.com/beyond-sw-camp/be18-2nd-SixSpecs-SpecGuard)** | 2025.10 ~ 12 | 이력서·포트폴리오 정합성 AI 검증 시스템 | Spring Boot, Python |
-
+| **[LION:LINK](https://github.com/ChungangHackathon)** | Nov 2026 | Alumni networking platform featuring alumni discovery, coffee chats, and real-time messaging | Spring Boot, MySQL |
+| **DrimFlow** | Fall 2026 | Embedded workflow platform developed through an industry-sponsored project | Java, Spring Boot, React |
+| **Hermes** | Fall 2026 | Smart home system that routes smartphone notifications to room-specific IoT devices | Android, Raspberry Pi, Python |
+| **[SAi](https://github.com/likelion14-hackathon-pride)** | Aug 2026 – Sep 2026 | Evidence-based AI platform for organizational knowledge automation | Django, PostgreSQL, pgvector |
+| **[VERITAS](https://github.com/2026-1-CAU-Capstone-Design-Team2)** | May 2026 – Jun 2026 | Local LLM-powered desktop assistant for research and document writing | Python, FastAPI, PySide6, llama.cpp |
+| **[Samsung Accounting Corporation – Ansan Branch](https://ssacc.kr)** | Feb 2026 – Oct 2026 | Independently developed a corporate website and administrative CMS for a client | Django, React, PostgreSQL |
+| **AcaManager** | Dec 2025 – Oct 2026 | Academy management system used by two teams for an academic semester; now discontinued | Spring Boot, React, PostgreSQL |
+| **[ORDER101](https://github.com/beyond-sw-camp/be18-fin-SYNERGY-ORDER101)** | Oct 2025 – Dec 2025 | Integrated SCM platform for procurement, inventory, and delivery management with AI-powered demand forecasting | Spring Boot, FastAPI, LightGBM, CatBoost |
+| **[SpecGuard](https://github.com/beyond-sw-camp/be18-2nd-SixSpecs-SpecGuard)** | Oct 2025 – Dec 2025 | AI-powered consistency verification system for resumes and portfolios | Spring Boot, Python |
 
 ## 🛠️ Tech Stack
 
@@ -66,21 +64,21 @@
 
 ## 🏆 Awards
 
-| 수상 및 성과 | 결과 | 날짜 |
+| Competition | Achievement | Date |
 |:---|:---|:---|
-| 멋쟁이사자처럼 중앙해커톤 (멋사동네) | 최우수상 | 2026.11 |
-| 중앙대학교 다학제 융합 IoT 가전분야 캡스톤디자인 경진대회 (Hermes) | 우수상 | 2026.10 |
-| 멋쟁이사자처럼 대학 14기 중앙 해커톤 (SAi) | LIKELION TRACK 2위 · 장려상 | 2026.08 |
-| AX 인재전쟁 – 마이리얼트립 트랙 | 본선 진출 (Top 10) | 2026.06 |
-| 천안시 스마트시티를 위한 AI 아이디어 공모전 | 우수상 | 2026.01 |
+| LIKELION Chung-Ang University Hackathon (LION:LINK) | Grand Prize | Nov 2026 |
+| Chung-Ang University Multidisciplinary IoT Capstone Design Competition (Hermes) | Excellence Award | Oct 2026 |
+| LIKELION 14th National University Hackathon (SAi) | 2nd Place in LIKELION Track · Encouragement Award | Aug 2026 |
+| AX Talent Competition – MyRealTrip Track | Finalist (Top 10) | Jun 2026 |
+| Cheonan Smart City AI Idea Competition | Excellence Award | Jan 2026 |
 
-## 🎖️ Certifications
+## 🎖️ Certifications & Assessments
 
-| 자격 및 평가 | 취득일 |
+| Certification / Assessment | Date |
 |:---|:---|
-| TOPCIT Level 4 (700 Points) | 2026.10 |
-| ADsP (데이터분석 준전문가) | 2025.06 |
-| SQLD (SQL 개발자) | 2025.04 |
+| TOPCIT Level 4 (700 Points) | Oct 2026 |
+| ADsP | Jun 2025 |
+| SQLD | Apr 2025 |
 
 ## 📊 GitHub Stats
 
