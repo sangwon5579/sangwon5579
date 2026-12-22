@@ -76,6 +76,7 @@
 
 | Certification / Assessment | Date |
 |:---|:---|
+| Engineer Information Processing | Dec 2026 |
 | TOPCIT Level 4 (700 Points) | Oct 2026 |
 | ADsP | Jun 2025 |
 | SQLD | Apr 2025 |
